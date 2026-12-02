@@ -1,0 +1,6 @@
+{
+  "name": "DropReel",
+  "description": "Send a shareable upload link so anyone can drop photos or videos straight into your private inbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

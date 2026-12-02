@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy File Transfer — Shareable Photo & Video Transfer</title>
+    <meta name="description" content="Send a shareable upload link so anyone can transfer photos or videos straight into your private inbox." />
+    <meta property="og:title" content="Easy File Transfer — Shareable Photo & Video Transfer" />
+    <meta property="og:description" content="Send a shareable upload link so anyone can transfer photos or videos straight into your private inbox." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot-fallback" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;font-family:system-ui,-apple-system,sans-serif;color:#52525b;background:#fafafa;font-size:14px;">
+        <span>Loading Easy File Transfer...</span>
+      </div>
+    </div>
+    <script>
+      window.setTimeout(function () {
+        var el = document.getElementById('boot-fallback');
+        if (el) {
+          el.innerHTML = '<div style="max-width:340px;line-height:1.5;color:#18181b;"><strong>Taking longer than expected</strong><br/><span style="color:#52525b;font-size:13px;">Tap reload to retry loading Easy File Transfer.</span><br/><button onclick="window.location.reload()" style="margin-top:12px;padding:8px 16px;border-radius:8px;border:none;background:#2563eb;color:#fff;font-size:13px;font-weight:500;cursor:pointer;">Reload</button></div>';
+        }
+      }, 6000);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
